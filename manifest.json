@@ -1,10 +1,10 @@
 {
   "name": "JOLOGA · Presupuestos Electricistas",
-  "short_name": "JOLOGA",
+  "short_name": "José López",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f6f9",
-  "theme_color": "#263d59",
+  "theme_color": "#071317",
   "icons": [
     {
       "src": "icons/icon-192.png",
